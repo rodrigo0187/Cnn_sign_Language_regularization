@@ -1,7 +1,9 @@
 # Cnn_sign_Language_regularization
 
 **Evaluación:** EFT · TLY1102 Técnicas Avanzadas de Machine Learning I
+
 **Docente:** Jazna Meza
+
 **Integrantes:** Rodrigo Aedo · Benjamin Figueroa · Martina López
 
 Sistema de clasificación de las letras del alfabeto de lengua de señas americana (ASL) a partir de imágenes en escala de grises. Compara un perceptrón multicapa (MLP), usado como referencia, con una red convolucional (CNN) con técnicas de regularización, y evalúa su comportamiento tanto en el conjunto de prueba del dataset como en fotografías reales tomadas por el equipo.
